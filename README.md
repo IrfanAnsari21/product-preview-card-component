@@ -8,8 +8,8 @@ This is my solution to the Product Preview Card Component challenge on Frontend 
 
 ### Links
 
-* Solution URL: [Add your GitHub repo link here]
-* Live Site URL: [Add your live site link here]
+* Solution URL: [https://github.com/IrfanAnsari21/product-preview-card-component.git]
+* Live Site URL: [https://irfanansari21.github.io/product-preview-card-component/]
 
 ---
 
